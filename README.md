@@ -1,58 +1,69 @@
-<!-- <h1 align="center">Hello <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px">,</h1>
+<p><img src="assets/banner.svg" width="100%" alt="Harshil Kachhadiya. Full-stack developer who automates the boring parts."></p>
 
-<h2 align="center">I'm Harshil Kachhadiya</h2> -->
-<img src="banner.png" width="60%" /> 
+Hi, I'm Harshil. I build web apps with **.NET Core** and the **MERN stack**, and Chrome extensions that take care of small, repeated tasks.
 
-## About Me
+- Software Engineer at [Silver Touch Technologies](https://www.silvertouch.com), working with .NET Core
+- Learning advanced backend architecture and scalable systems
+- Ahmedabad, Gujarat
 
-Hi, I'm **Harshil Kachhadiya** 👋  
-I’m a passionate **Full Stack Developer** specializing in the **MERN Stack** and **.NET Ecosystem**.
+<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app"><img src="assets/links/portfolio.svg" height="34" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/harshil-kachhadiya-424795344"><img src="assets/links/linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="mailto:harshilkachhadiya.dev@gmail.com"><img src="assets/links/email.svg" height="34" alt="Email"></a>
+<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/resume.pdf"><img src="assets/links/resume.svg" height="34" alt="Resume"></a>
 
-- 💻 Currently working with **ASP.NET Core & MERN Stack**
-- 🌱 Learning **Advanced Backend Architecture & Scalable Systems**
-- 🚀 Building modern, high-performance web applications
+## Things I built
 
----
+<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/fillwink"><img src="assets/projects/fillwink.png" align="right" width="400" alt="A sign-up form filled in by FillWink, next to its list of fields"></a>
 
-## Languages & Frameworks
+### FillWink
 
-### Frontend & Core
-![HTML](https://img.shields.io/badge/HTML-934d32?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-934d32?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-934d32?style=for-the-badge&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-934d32?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-934d32?style=for-the-badge&logo=nextdotjs&logoColor=white)
+I was tired of typing the same test form again and again. Now it takes one shortcut.
 
-### Backend & Desktop
-![C#](https://img.shields.io/badge/CSharp-934d32?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-934d32?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-934d32?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-934d32?style=for-the-badge&logo=express&logoColor=white)
+FillWink fills in a form with test data, all at once or one field at a time. Everything stays in the browser.
 
----
+`TypeScript` `React` `Tailwind CSS` `WXT`
 
-## Databases & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-934d32?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-934d32?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-934d32?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-934d32?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-934d32?style=for-the-badge&logo=supabase&logoColor=white)
+[Chrome Web Store](https://chromewebstore.google.com/detail/idjncnjicbdknmcnpohdhmjlkadbkimm) · [Case study](https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/fillwink) · [Video](https://www.youtube.com/watch?v=toP7uN5f3Oc)
 
----
+<br clear="all">
 
-## Tools
-![Git](https://img.shields.io/badge/Git-934d32?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-934d32?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-934d32?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-934d32?style=for-the-badge&logo=visualstudio&logoColor=white)
+<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/startnook"><img src="assets/projects/startnook.png" align="right" width="400" alt="The Startnook new tab page in dark and light, with a clock, search bar, shortcuts and notes"></a>
 
----
+### Startnook
 
-## Contact Me
+Chrome's new tab felt too plain. I turned it into a place for notes, tasks and links.
 
-[![Gmail](https://img.shields.io/badge/Gmail-934d32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshil23kachhadiya@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-934d32?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_USERNAME)
+Notes are saved in the browser, so they work offline, and then sync to your other computers.
 
----
+`TypeScript` `Vite` `Supabase`
 
-⭐ Thanks for visiting my profile!
+[Chrome Web Store](https://chromewebstore.google.com/detail/oacblkmnpkpfkpnceieoajibabgookip) · [Case study](https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/startnook) · [Video](https://www.youtube.com/watch?v=UI5o4bcc-H4)
+
+<br clear="all">
+
+<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/livewired"><img src="assets/projects/livewired.png" align="right" width="400" alt="The LiveWired app with a week calendar, a creator who is live now and the streams later today"></a>
+
+### LiveWired
+
+Followers had to check every platform to find the next stream. I built the backend that reminds them in their own time.
+
+I worked alone on the backend and database during my internship at Silver Touch.
+
+`Supabase` `Supabase Functions`
+
+[Google Play](https://play.google.com/store/apps/details?id=com.livewired.livewired) · [Case study](https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/livewired)
+
+<br clear="all">
+
+## What I work with
+
+| Area | Technologies |
+|---|---|
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS |
+| **Backend** | C#, .NET Core, Node.js, Express.js |
+| **Databases** | MongoDB, Supabase, SQL Server, PostgreSQL, MySQL |
+| **Tools** | Git, GitHub, VS Code, Visual Studio |
+
+## Let's talk
+
+Have a question, a role or a project to discuss? Write to me at [harshilkachhadiya.dev@gmail.com](mailto:harshilkachhadiya.dev@gmail.com).

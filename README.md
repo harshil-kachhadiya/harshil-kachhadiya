@@ -41,20 +41,6 @@ Notes are saved in the browser, so they work offline, and then sync to your othe
 
 <br clear="all">
 
-<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/livewired"><img src="assets/projects/livewired.png" align="right" width="400" alt="The LiveWired app with a week calendar, a creator who is live now and the streams later today"></a>
-
-### LiveWired
-
-Followers had to check every platform to find the next stream. I built the backend that reminds them in their own time.
-
-I worked alone on the backend and database during my internship at Silver Touch.
-
-`Supabase` `Supabase Functions`
-
-[Google Play](https://play.google.com/store/apps/details?id=com.livewired.livewired) · [Case study](https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/livewired)
-
-<br clear="all">
-
 ## What I work with
 
 | Area | Technologies |

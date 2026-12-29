@@ -6,14 +6,14 @@ Hi, I'm Harshil. I build web apps with **.NET Core** and the **MERN stack**, and
 - Learning advanced backend architecture and scalable systems
 - Ahmedabad, Gujarat
 
-<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app"><img src="assets/links/portfolio.svg" height="34" alt="Portfolio"></a>
+<a href="https://harshilkachhadiya.vercel.app"><img src="assets/links/portfolio.svg" height="34" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/harshil-kachhadiya-424795344"><img src="assets/links/linkedin.svg" height="34" alt="LinkedIn"></a>
 <a href="mailto:harshilkachhadiya.dev@gmail.com"><img src="assets/links/email.svg" height="34" alt="Email"></a>
-<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/resume.pdf"><img src="assets/links/resume.svg" height="34" alt="Resume"></a>
+<a href="https://harshilkachhadiya.vercel.app/resume.pdf"><img src="assets/links/resume.svg" height="34" alt="Resume"></a>
 
 ## Things I built
 
-<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/fillwink"><img src="assets/projects/fillwink.png" align="right" width="400" alt="A sign-up form filled in by FillWink, next to its list of fields"></a>
+<a href="https://harshilkachhadiya.vercel.app/projects/fillwink"><img src="assets/projects/fillwink.png" align="right" width="400" alt="A sign-up form filled in by FillWink, next to its list of fields"></a>
 
 ### FillWink
 
@@ -23,11 +23,11 @@ FillWink fills in a form with test data, all at once or one field at a time. Eve
 
 `TypeScript` `React` `Tailwind CSS` `WXT`
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/idjncnjicbdknmcnpohdhmjlkadbkimm) · [Case study](https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/fillwink) · [Video](https://www.youtube.com/watch?v=toP7uN5f3Oc)
+[Chrome Web Store](https://chromewebstore.google.com/detail/idjncnjicbdknmcnpohdhmjlkadbkimm) · [Case study](https://harshilkachhadiya.vercel.app/projects/fillwink) · [Video](https://www.youtube.com/watch?v=toP7uN5f3Oc)
 
 <br clear="all">
 
-<a href="https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/startnook"><img src="assets/projects/startnook.png" align="right" width="400" alt="The Startnook new tab page in dark and light, with a clock, search bar, shortcuts and notes"></a>
+<a href="https://harshilkachhadiya.vercel.app/projects/startnook"><img src="assets/projects/startnook.png" align="right" width="400" alt="The Startnook new tab page in dark and light, with a clock, search bar, shortcuts and notes"></a>
 
 ### Startnook
 
@@ -37,7 +37,7 @@ Notes are saved in the browser, so they work offline, and then sync to your othe
 
 `TypeScript` `Vite` `Supabase`
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/oacblkmnpkpfkpnceieoajibabgookip) · [Case study](https://portfolio-ten-tawny-96wcux90ed.vercel.app/projects/startnook) · [Video](https://www.youtube.com/watch?v=UI5o4bcc-H4)
+[Chrome Web Store](https://chromewebstore.google.com/detail/oacblkmnpkpfkpnceieoajibabgookip) · [Case study](https://harshilkachhadiya.vercel.app/projects/startnook) · [Video](https://www.youtube.com/watch?v=UI5o4bcc-H4)
 
 <br clear="all">
 
